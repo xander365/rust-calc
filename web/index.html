@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rust-calc</title>
+  </head>
+  <body>
+    <main>
+      <h1>rust-calc</h1>
+      <form id="calc-form" autocomplete="off">
+        <label for="expression">Expression</label>
+        <div class="row">
+          <input id="expression" name="expression" placeholder="2 ^ 10, sqrt 81, cos pi" required autofocus />
+          <button type="submit">=</button>
+        </div>
+        <p class="hint">
+          <code>NUMBER</code>, <code>FUNCTION NUMBER</code>, or <code>NUMBER OP NUMBER</code>, separated by spaces.
+          Functions: sin cos tan (radians), sqrt ln log10 exp abs. Operators: + - * / % ^. Constants: pi e.
+        </p>
+      </form>
+      <output id="result" aria-live="polite"></output>
+      <ol id="history"></ol>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
